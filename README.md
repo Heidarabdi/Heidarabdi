@@ -9,18 +9,18 @@
 </div>
 
 <p align="center">
-  <a href="https://heidar-dev.pages.dev/"><img src="https://img.shields.io/badge/Digital_Portfolio-7B61FF?style=for-the-badge&logo=react&logoColor=white" /></a>
+  <a href="https://heidar-dev.pages.dev/"><img src="https://img.shields.io/badge/Digital_Portfolio-7B61FF?style=for-the-badge&logo=astro&logoColor=white" /></a>
   <a href="mailto:xeydarcabdi3@gmail.com"><img src="https://img.shields.io/badge/Direct_Email-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-### Modern Full Stack Engineering
+### 🔱 Modern Full Stack Engineering
 Innovative developer dedicated to building world-class digital products. I specialize in the intersection of **High-Performance Web Systems** and **AI/Machine Learning**. Based in Mogadishu, Somalia, I develop solutions that are not just functional, but transformative.
 
 ---
 
-### Technical Ecosystem
+### 🛠️ Technical Ecosystem
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
@@ -50,35 +50,45 @@ Innovative developer dedicated to building world-class digital products. I speci
 
 ---
 
-### Statistics & Metrics
+### 📂 Featured Open Source Projects
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Heidarabdi&show_icons=true&theme=transparent&hide_border=true" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heidarabdi&layout=compact&theme=transparent&hide_border=true" height="180px" />
+  <a href="https://github.com/Heidarabdi/nuur_fashion_commerce">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Heidarabdi&repo=nuur_fashion_commerce&theme=dracula&show_owner=true" />
+  </a>
+  <a href="https://github.com/Heidarabdi/ai-grading-platform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Heidarabdi&repo=ai-grading-platform&theme=dracula&show_owner=true" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Heidarabdi&theme=transparent&hide_border=true" width="100%" />
+  <a href="https://github.com/Heidarabdi/sign-language-dictionary">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Heidarabdi&repo=sign-language-dictionary&theme=dracula&show_owner=true" />
+  </a>
+  <a href="https://github.com/Heidarabdi/student-performance">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Heidarabdi&repo=student-performance&theme=dracula&show_owner=true" />
+  </a>
 </p>
 
 ---
 
-### Career Trajectory
+### 📊 Vital Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Heidarabdi&show_icons=true&theme=dracula&hide_border=true&count_private=true&include_all_commits=true" height="190px" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heidarabdi&layout=compact&theme=dracula&hide_border=true" height="190px" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Heidarabdi&theme=dracula&hide_border=true" width="100%" />
+</p>
+
+---
+
+### 💼 Career Snapshot
 
 | Phase | Milestone | Core Focus |
 | :--- | :--- | :--- |
 | **Active** | **AI Developer** @ Setsom Institute | Machine Learning & Robotics |
 | **2024** | **Web Developer** @ SNWO | Digital Transformation |
-| **2023** | **IT Specialist** | infrastructure Optimization |
-
----
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=transparent" />
-</p>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Heidarabdi&color=7B61FF&style=for-the-badge&label=DIGITAL+VISITORS" />
-</div>
+| **2023** | **IT Specialist** | Infrastructure Optimization |
