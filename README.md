@@ -1,4 +1,4 @@
-# <p align="center">Hi there, I'm Heidar Abdi Ahmed 👋</p> 
+# <p align="center">Hi there, I'm Heidar Abdi Ahmed 👋</p>  
 
 <p align="center">
   <a href="https://heidar-dev.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-blueviolet?style=for-the-badge&logo=react" /></a>
