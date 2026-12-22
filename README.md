@@ -18,7 +18,7 @@ I’m especially interested in how students use software. If an AI grades your e
 ## 🛠️ How I build
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,astro,tailwind,flutter,dart,nodejs,postgres,cloudflare,python,fastapi,sklearn&amp;theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Castro%2Ctailwind%2Cflutter%2Cdart%2Cnodejs%2Cpostgres%2Ccloudflare%2Cpython%2Cfastapi%2Csklearn&amp;theme=dark">
   <img width="100%" alt="TypeScript, React, Next.js, Astro, Tailwind CSS, Flutter, Dart, Node.js, PostgreSQL, Cloudflare Workers, Python, FastAPI and scikit-learn" src="https://skillicons.dev/icons?i=ts,react,nextjs,astro,tailwind,flutter,dart,nodejs,postgres,cloudflare,python,fastapi,sklearn&amp;theme=light">
 </picture>
 
