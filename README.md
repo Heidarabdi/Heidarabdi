@@ -4,9 +4,9 @@ I’m a full-stack developer and machine learning engineer based in **Mogadishu,
 
 I’m especially interested in how students use software. If an AI grades your exam, can you see why you lost a mark? Can you challenge it? Those questions shaped the way I built my grading app.
 
-[Portfolio](https://heidar-dev.pages.dev/) · [Email me](mailto:xeydarcabdi3@gmail.com)
+🌐 [Portfolio](https://heidar-dev.pages.dev/) · ✉️ [Email me](mailto:xeydarcabdi3@gmail.com)
 
-## Explore my work
+## 🚀 Explore my work
 
 | Project | What I built |
 | --- | --- |
@@ -15,8 +15,28 @@ I’m especially interested in how students use software. If an AI grades your e
 | [AI Grading Platform](https://heidar-dev.pages.dev/projects) | Students get an explanation for each score and can flag an answer for review. Teachers see the scanned page alongside the dispute. |
 | [My portfolio](https://github.com/Heidarabdi/my-portfolio) | The Astro and TypeScript source for my site, including the project gallery and blog. |
 
-## How I build
+## 🛠️ How I build
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,astro,tailwind,flutter,dart,nodejs,postgres,cloudflare,python,fastapi,sklearn&amp;theme=dark">
+  <img width="100%" alt="TypeScript, React, Next.js, Astro, Tailwind CSS, Flutter, Dart, Node.js, PostgreSQL, Cloudflare Workers, Python, FastAPI and scikit-learn" src="https://skillicons.dev/icons?i=ts,react,nextjs,astro,tailwind,flutter,dart,nodejs,postgres,cloudflare,python,fastapi,sklearn&amp;theme=light">
+</picture>
 
 I use **TypeScript** with React and TanStack Start on the web, **Flutter** or **Expo** on mobile, and **PostgreSQL** for data. For machine learning, I work in **Python** with scikit-learn and serve models through FastAPI.
 
-I wrote about [how I built my 2026 projects](https://heidar-dev.pages.dev/blog/building-the-2026-projects), including how I choose a database, share code across apps and test the parts that can break in production.
+📝 I wrote about [how I built my 2026 projects](https://heidar-dev.pages.dev/blog/building-the-2026-projects), including how I choose a database, share code across apps and test the parts that can break in production.
+
+## 📊 GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Heidarabdi&amp;theme=github_dark">
+  <img width="100%" alt="GitHub contributions over the past year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Heidarabdi&amp;theme=github_light">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Heidarabdi&amp;theme=github_dark">
+  <img width="49%" alt="GitHub stars, commits, pull requests, issues and contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Heidarabdi&amp;theme=github_light">
+</picture><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Heidarabdi&amp;theme=github_dark">
+  <img width="49%" alt="Most common languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Heidarabdi&amp;theme=github_light">
+</picture>
