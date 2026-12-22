@@ -1,4 +1,4 @@
-[![Heidar Abdi Ahmed — Full-stack developer and machine learning engineer in Mogadishu, Somalia](./banner.svg)](https://heidar-dev.pages.dev/)
+[![Heidar Abdi Ahmed — Full-stack developer and machine learning engineer in Mogadishu, Somalia](./typing-banner.svg)](https://heidar-dev.pages.dev/)
 
 Salaan 👋 I’m a full-stack developer and machine learning engineer based in **Mogadishu, Somalia**. I freelance at **Setsom Institute for Robotics Engineering and Technology**, where I build web apps and Python models.
 
