@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-labelledby="title desc">
+<title id="title">Heidar Abdi Ahmed</title>
+<desc id="desc">Full-stack developer and machine learning engineer in Mogadishu, Somalia. A smiling retro computer sits beside a typing prompt.</desc>
+<style>
+  .role { opacity: 0 }
+  .first { opacity: 1 }
+  .cursor { display:none }
+  @media all {
+    .role { animation: show 12s infinite; animation-delay: var(--delay) }
+    .type { animation: reveal 4s steps(var(--letters)) infinite }
+    .cursor { display:inline; animation: move 4s steps(var(--letters)) infinite }
+    @keyframes show { 0%,33.32% {opacity:1} 33.33%,100% {opacity:0} }
+    @keyframes reveal { 0%,100% {width:0px} 42%,84% {width:var(--end)} }
+    @keyframes move { 0%,100% {transform:translateX(0)} 42%,84% {transform:translateX(var(--end))} }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .role, .type, .cursor { animation: none }
+    .cursor { display: none }
+  }
+</style>
+<defs>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#29282b" opacity=".24"/></pattern>
+  <pattern id="keys" width="23" height="11" patternUnits="userSpaceOnUse"><rect width="19" height="8" rx="2" fill="#29282b"/></pattern>
+</defs>
+<rect width="1200" height="326" rx="24" fill="#fff2e3"/>
+<circle cx="963" cy="163" r="147" fill="#ff4d16"/>
+<path d="M733 36h109v106H733zM1068 167h105v120h-105z" fill="url(#dots)"/>
+<g fill="#29282b" font-family="Arial, sans-serif">
+  <circle cx="66" cy="71" r="10" fill="#ff4d16"/>
+  <text x="91" y="79" font-size="23" font-weight="bold" letter-spacing="4">MOGADISHU, SOMALIA</text>
+  <text x="49" y="182" font-size="70" textLength="630" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" font-weight="900">Heidar Abdi Ahmed</text>
+</g>
+<g font-family="monospace" font-size="36" font-weight="bold" fill="#29282b">
+  <path d="m58 222 15 14-15 14" stroke="#ff4d16" stroke-width="7" fill="none"/>
+  <g class="role first" style="--delay:0s;--letters:20;--end:440px" transform="translate(93 0)">
+    <clipPath id="line0"><rect class="type" y="200" width="440" height="70"/></clipPath>
+    <text y="248" textLength="440" lengthAdjust="spacingAndGlyphs" clip-path="url(#line0)">Full-stack developer</text>
+    <rect class="cursor" y="217" width="5" height="39" fill="#ff4d16"/>
+  </g>
+  <g class="role " style="--delay:4s;--letters:25;--end:550px" transform="translate(93 0)">
+    <clipPath id="line1"><rect class="type" y="200" width="550" height="70"/></clipPath>
+    <text y="248" textLength="550" lengthAdjust="spacingAndGlyphs" clip-path="url(#line1)">Machine learning engineer</text>
+    <rect class="cursor" y="217" width="5" height="39" fill="#ff4d16"/>
+  </g>
+  <g class="role " style="--delay:8s;--letters:17;--end:374px" transform="translate(93 0)">
+    <clipPath id="line2"><rect class="type" y="200" width="374" height="70"/></clipPath>
+    <text y="248" textLength="374" lengthAdjust="spacingAndGlyphs" clip-path="url(#line2)">Web &amp; mobile apps</text>
+    <rect class="cursor" y="217" width="5" height="39" fill="#ff4d16"/>
+  </g>
+</g>
+<g stroke="#29282b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="954" cy="278" rx="156" ry="10" fill="#29282b" stroke="none"/>
+  <path d="M914 200h94l12 44H902z" fill="#ffb193"/>
+  <rect x="858" y="54" width="215" height="161" rx="22" fill="#ffb193"/>
+  <rect x="839" y="54" width="211" height="161" rx="22" fill="#fff2e3"/>
+  <rect x="857" y="72" width="175" height="115" rx="19" fill="#29282b"/>
+  <path d="M913 107v17m59-17v17m-60 13q30 34 61 0" fill="none" stroke="#ffb193" stroke-width="10"/>
+  <path d="M869 201h30"/>
+  <circle cx="1018" cy="201" r="5" fill="#ff4d16" stroke="none"/>
+  <path d="M845 238h190l25 29v10H820v-10z" fill="#ffb193"/>
+  <path d="M845 238h190l25 29H820z" fill="#fff2e3"/>
+  <path d="M851 243h177l12 19H839z" fill="url(#keys)" stroke="none"/>
+  <path d="M1107 62v51m-25-26h50m-43-18 36 36m0-36-36 36M797 176v38m-19-19h38" stroke-width="8"/>
+</g>
+</svg>

@@ -1,6 +1,6 @@
-# Salaan 👋 I’m Heidar Abdi Ahmed
+[![Heidar Abdi Ahmed — Full-stack developer and machine learning engineer in Mogadishu, Somalia](./banner.svg)](https://heidar-dev.pages.dev/)
 
-I’m a full-stack developer and machine learning engineer based in **Mogadishu, Somalia**. I freelance at **Setsom Institute for Robotics Engineering and Technology**, where I build web apps and Python models.
+Salaan 👋 I’m a full-stack developer and machine learning engineer based in **Mogadishu, Somalia**. I freelance at **Setsom Institute for Robotics Engineering and Technology**, where I build web apps and Python models.
 
 I’m especially interested in how students use software. If an AI grades your exam, can you see why you lost a mark? Can you challenge it? Those questions shaped the way I built my grading app.
 
@@ -27,6 +27,11 @@ I use **TypeScript** with React and TanStack Start on the web, **Flutter** or **
 📝 I wrote about [how I built my 2026 projects](https://heidar-dev.pages.dev/blog/building-the-2026-projects), including how I choose a database, share code across apps and test the parts that can break in production.
 
 ## 📊 GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Heidarabdi&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;currStreakLabel=FFB193&amp;ring=FF4D16&amp;fire=FF4D16&amp;card_width=720">
+  <img width="100%" alt="Total GitHub contributions, current streak and longest streak" src="https://streak-stats.demolab.com?user=Heidarabdi&amp;theme=default&amp;background=FFFFFF&amp;border=D0D7DE&amp;stroke=D0D7DE&amp;currStreakLabel=BF3814&amp;ring=FF4D16&amp;fire=FF4D16&amp;card_width=720">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Heidarabdi&amp;theme=github_dark">
